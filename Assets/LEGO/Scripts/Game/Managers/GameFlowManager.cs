@@ -47,7 +47,6 @@ namespace Unity.LEGO.Game
 #endif
 
             // Enable camera depth texture to ensure fog works even without shadows.
-            Camera.main.depthTextureMode = DepthTextureMode.Depth;
 
             // Backup and lock look rotation
             if (m_FreeLookCamera)
