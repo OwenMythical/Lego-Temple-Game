@@ -118,12 +118,11 @@ Material:
     - _WorkflowMode: 1
     - _ZWrite: 1
     m_Colors:
-    - _BaseColor: {r: 0, g: 0.59607846, b: 0.5803922, a: 1}
-    - _Color: {r: 0, g: 0.5960784, b: 0.5803921, a: 1}
+    - _BaseColor: {r: 0.67295593, g: 0.5822809, b: 0.40419677, a: 1}
+    - _Color: {r: 0.67295593, g: 0.5822809, b: 0.40419674, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
   m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!114 &9069361520439691685
 MonoBehaviour:
   m_ObjectHideFlags: 11
