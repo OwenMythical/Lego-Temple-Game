@@ -16,9 +16,8 @@ public class Cutscene : MonoBehaviour
 
     IEnumerator Timer()
     {
-        yield return new WaitForSeconds(5f);
+        yield return new WaitForSeconds(8f);
         Main.enabled = true;
         CutsceneCam.enabled = false;
-        Controller.enabled = true;
     }
 }
