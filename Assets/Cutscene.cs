@@ -19,5 +19,6 @@ public class Cutscene : MonoBehaviour
         yield return new WaitForSeconds(8f);
         Main.enabled = true;
         CutsceneCam.enabled = false;
+        Controller.SetInputEnabled(true);
     }
 }
