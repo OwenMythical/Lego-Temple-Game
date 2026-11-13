@@ -211,7 +211,7 @@ namespace Unity.LEGO.UI
             }
 
             // Rotate object to look at main camera.
-            transform.rotation = Quaternion.LookRotation(-Camera.main.transform.forward, Camera.main.transform.up);
+            //transform.rotation = Quaternion.LookRotation(-Camera.main.transform.forward, Camera.main.transform.up);
         }
 
         void StartActivate()

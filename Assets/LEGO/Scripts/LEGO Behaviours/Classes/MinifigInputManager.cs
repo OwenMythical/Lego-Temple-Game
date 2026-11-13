@@ -27,7 +27,7 @@ namespace Unity.LEGO.Behaviours
             // If we have won, turn to the camera and do a little celebration!
             if (evt.Win)
             {
-                m_MinifigController.TurnTo(Camera.main.transform.position);
+               // m_MinifigController.TurnTo(Camera.main.transform.position);
 
                 var randomCelebration = Random.Range(0, 3);
                 switch (randomCelebration)
