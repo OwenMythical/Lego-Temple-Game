@@ -967481,7 +967481,7 @@ MonoBehaviour:
   m_AudioVolume: 1
   m_Pause: 9999999
   m_Repeat: 0
-  m_Time: 75
+  m_Time: 80
   m_Collide: 0
   m_Distance: 500
 --- !u!114 &930993333
