@@ -1,11 +1,10 @@
 using UnityEditor;
 using UnityEngine;
 using Unity.LEGO.Minifig;
-using UnityEditorInternal;
 
 namespace Unity.LEGO.EditorExt
 {
-    [CustomEditor(typeof(MinifigVoiceAnimationController))]
+    /*[CustomEditor(typeof(MinifigVoiceAnimationController))]
     public class MinifigVoiceAnimationControllerEditor : Editor
     {
         private MinifigVoiceAnimationController controller;
@@ -97,5 +96,5 @@ namespace Unity.LEGO.EditorExt
 
             serializedObject.ApplyModifiedProperties();
         }
-    }
+    }*/
 }

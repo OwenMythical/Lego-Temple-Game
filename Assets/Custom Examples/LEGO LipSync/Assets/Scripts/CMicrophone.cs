@@ -9,7 +9,7 @@ using System;
 //          CMicrophone
 //====================================================================================================
 public class CMicrophone : MonoBehaviour
-{
+{/*
 //================================================================================================
 //  MEMBERS
 //================================================================================================
@@ -286,5 +286,5 @@ public class CMicrophone : MonoBehaviour
     }
 
     // Existing methods (LookUpMicrophoneDevices, InitialiseMicrophoneInput, etc.)
-
+    */
 }

@@ -1,11 +1,14 @@
 using UnityEditor;
 using Unity.LEGO.Behaviours.Actions;
+using UnityEngine;
 
 namespace Unity.LEGO.EditorExt
 {
-    [CustomEditor(typeof(OpenUICanvasAction), true)]
+    /*
+     * [CustomEditor(typeof(OpenUICanvasAction), true)]
     public class OpenUICanvasActionEditor : ActionEditor
     {
+      
         SerializedProperty m_CanvasProp;
         SerializedProperty m_AutoCloseProp;
         SerializedProperty m_CloseTimeProp;
@@ -35,5 +38,8 @@ namespace Unity.LEGO.EditorExt
             EditorGUILayout.PropertyField(m_CooldownTime);
             EditorGUI.EndDisabledGroup();
         }
+       
+       
     }
+       */
 }
